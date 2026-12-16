@@ -44,7 +44,7 @@
     <button type="button" class="bbtn" onclick="document.getElementById('modal').style.display='flex'">⭐ Unlock Pro</button>
   </div>
 </div>
-<div class="overlay" id="modal"><div class="mbox"><h3>⭐ Unlock Unlimited Pins</h3><p>Free plan includes 10 pins. Upgrade once for £2.99 forever!</p><button type="button" class="btn buy" onclick="goPay()">💳 Buy Unlock Code (£2.99)</button><input id="cinput" placeholder="Enter Code STUFFVIP26)"><button type="button" class="btn save" onclick="activatePro()">Activate Pro</button><button type="button" class="bbtn" onclick="document.getElementById('modal').style.display='none'" style="width:100%;margin-top:8px">Close</button></div></div>
+<div class="overlay" id="modal"><div class="mbox"><h3>⭐ Unlock Unlimited Pins</h3><p>Free plan includes 10 pins. Upgrade once for £2.99 forever!</p><button type="button" class="btn buy" onclick="goPay()">💳 Buy Unlock Code (£2.99)</button><input id="cinput" placeholder="Enter Unlock Code from Receipt")"><button type="button" class="btn save" onclick="activatePro()">Activate Pro</button><button type="button" class="bbtn" onclick="document.getElementById('modal').style.display='none'" style="width:100%;margin-top:8px">Close</button></div></div>
 <div class="overlay" id="lockscr"><div class="mbox"><div style="font-size:44px;margin-bottom:8px">👆</div><h3>PinMyStuff Locked</h3><p id="biomsg" style="font-size:13px;color:#475569">Use your Fingerprint or Face ID to unlock your vault.</p><button type="button" class="btn save" onclick="unlockBio()">👆 Unlock with Fingerprint</button><button type="button" class="bbtn" onclick="resetBio()" style="width:100%;margin-top:8px">Reset Lock</button></div></div>
 <script>
 if('serviceWorker' in navigator)navigator.serviceWorker.register('sw.js');
