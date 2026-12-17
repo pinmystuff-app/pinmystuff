@@ -1,7 +1,7 @@
 {
   "name": "PinMyStuff",
   "short_name": "PinMyStuff",
-  "start_url": "/pinmystuff/",
+  "start_url": "/",
   "display": "standalone",
   "background_color": "#f8fafc",
   "theme_color": "#4f46e5",
